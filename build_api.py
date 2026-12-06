@@ -74,8 +74,9 @@ parses = [
 ]
 
 lives = [
-    {"name": "live", "type": 0, "url": D + "/live.txt", "epg": EPG},
-    {"name": "webview.m3u", "type": 0, "url": D + "/webview.m3u", "epg": EPG},
+    # 直播台单走 ghfast 代理取 IPTV 仓库的文件（那边 workflow 每 30 分钟维护）
+    {"name": "live", "type": 0, "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/live.txt", "epg": EPG},
+    {"name": "webview.m3u", "type": 0, "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/webview.m3u", "epg": EPG},
 ]
 
 cfg = {

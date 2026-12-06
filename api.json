@@ -6,13 +6,13 @@
     {
       "name": "live",
       "type": 0,
-      "url": "https://tv.750319.xyz/live.txt",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/live.txt",
       "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
     },
     {
       "name": "webview.m3u",
       "type": 0,
-      "url": "https://tv.750319.xyz/webview.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/webview.m3u",
       "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
     }
   ],
