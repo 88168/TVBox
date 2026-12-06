@@ -1,18 +1,18 @@
 {
- "spider": "https://__TV_DOMAIN__/spider.jar",
+ "spider": "https://tv.750319.xyz/spider.jar",
  "wallpaper": "https://picsum.photos/1280/720/?blur=2",
  "logo": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1723776411507/logo.gif",
  "lives": [
   {
    "name": "live",
    "type": 0,
-   "url": "https://__TV_DOMAIN__/live.txt",
+   "url": "https://tv.750319.xyz/live.txt",
    "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
   },
   {
    "name": "webview.m3u",
    "type": 0,
-   "url": "https://__TV_DOMAIN__/webview.m3u",
+   "url": "https://tv.750319.xyz/webview.m3u",
    "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
   }
  ],
@@ -21,36 +21,36 @@
    "key": "drpy_js_百忙无果",
    "name": "官源 | 芒果TV[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/百忙无果.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/百忙无果.js"
   },
   {
    "key": "drpy_js_奇珍异兽",
    "name": "官源 | 爱奇异[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/奇珍异兽.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/奇珍异兽.js"
   },
   {
    "key": "drpy_js_优酷",
    "name": "官源 | 优酷视频[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/优酷.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/优酷.js"
   },
   {
    "key": "drpy_js_腾云驾雾",
    "name": "官源 | 腾讯视频[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/腾云驾雾.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/腾云驾雾.js"
   },
   {
    "key": "drpy_js_央视网",
    "name": "📺央视网[官]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/央视网.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/央视网.js"
   },
   {
    "key": "csp_JianPian",
@@ -67,8 +67,8 @@
    "key": "drpy_js_菜狗",
    "name": "官源 | 搜狗[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/菜狗.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/菜狗.js"
   },
   {
    "key": "csp_XYQHiker_戏曲多多",
@@ -78,7 +78,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/戏曲多多.json"
+   "ext": "https://tv.750319.xyz/json/戏曲多多.json"
   },
   {
    "key": "csp_XYQBiu_在线之家",
@@ -88,21 +88,21 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/zxzj.json"
+   "ext": "https://tv.750319.xyz/json/zxzj.json"
   },
   {
    "key": "drpy_js_量子资源",
    "name": "量子资源[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/量子资源.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/量子资源.js"
   },
   {
    "key": "drpy_js_金牌",
    "name": "金牌影视[js]",
    "type": 3,
-   "api": "https://__TV_DOMAIN__/api/drpy2.min.js",
-   "ext": "https://__TV_DOMAIN__/js/金牌影视.js"
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/金牌影视.js"
   },
   {
    "key": "柚子资源",
@@ -185,7 +185,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/兔小贝.json"
+   "ext": "https://tv.750319.xyz/json/兔小贝.json"
   },
   {
    "key": "csp_XYQHiker_樱花动漫",
@@ -195,7 +195,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/樱花动漫.json"
+   "ext": "https://tv.750319.xyz/json/樱花动漫.json"
   },
   {
    "key": "csp_XYQHiker_动漫巴士",
@@ -205,7 +205,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/动漫巴士.json"
+   "ext": "https://tv.750319.xyz/json/动漫巴士.json"
   },
   {
    "key": "csp_XYQHiker_斗鱼直播",
@@ -215,7 +215,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/斗鱼直播.json"
+   "ext": "https://tv.750319.xyz/json/斗鱼直播.json"
   },
   {
    "key": "csp_XYQHiker_虎牙直播",
@@ -225,7 +225,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/虎牙直播.json"
+   "ext": "https://tv.750319.xyz/json/虎牙直播.json"
   },
   {
    "key": "csp_XYQHiker_看一看影视",
@@ -235,7 +235,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://__TV_DOMAIN__/json/看一看影视.json"
+   "ext": "https://tv.750319.xyz/json/看一看影视.json"
   }
  ],
  "parses": [
