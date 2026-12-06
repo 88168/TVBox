@@ -6,7 +6,7 @@ Source selection and liveness: see README.md in this folder.
 """
 import json
 
-D = "https://__TV_DOMAIN__"   # <-- replace with https://tv.750319.xyz when deploying
+D = "https://tv.750319.xyz"   # <-- replace with https://tv.750319.xyz when deploying
 EPG = "https://epg.v1.mk/json?ch={name}&date={date}"
 
 old = json.load(open("/home/hatch/workspace/iptv-upgrade/xyq/api.json", encoding="utf-8"))
@@ -57,12 +57,6 @@ sites = [
     {"key": "csp_BLSGod", "name": "🧲80S影视", "type": 3, "api": "csp_BLSGod",
      "searchable": 1, "quickSearch": 1, "filterable": 1},
     # ---- 知名度高的补充源 (Hiker rules, hosts verified alive 2026-12-06) ----
-    hiker_site("csp_XYQHiker_兔小贝", "🐰兔小贝", "兔小贝.json"),
-    hiker_site("csp_XYQHiker_樱花动漫", "🌸樱花动漫", "樱花动漫.json"),
-    hiker_site("csp_XYQHiker_动漫巴士", "🚌动漫巴士", "动漫巴士.json"),
-    hiker_site("csp_XYQHiker_斗鱼直播", "🐟斗鱼直播", "斗鱼直播.json"),
-    hiker_site("csp_XYQHiker_虎牙直播", "🐯虎牙直播", "虎牙直播.json"),
-    hiker_site("csp_XYQHiker_看一看影视", "👀看一看影视", "看一看影视.json"),
 ]
 
 # Parses ordered fastest-first (single-sample response time from this VM, 2026-12-06):

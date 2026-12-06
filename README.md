@@ -11,14 +11,14 @@
 
 | 文件 | 说明 |
 |---|---|
-| `api.json` | 新配置（草稿）：21 个源、8 个解析、2 个直播 |
+| `api.json` | 新配置：15 个源、8 个解析、2 个直播 |
 | `build_api.py` | 生成 `api.json` 的脚本 |
 | `spider.jar` | 沿用旧配置的 CatVod 爬虫引擎（已反编译验明，无需重写） |
 | `spider-src/` | spider.jar 的 jadx 反编译源码（参考用） |
 | `configjar-src/` | 空。`xyq/jar/config.jar` 未反编译——它不在 api.json 里引用，作用不明，先不动 |
 | `api/drpy2.min.js`、`gbk.js`、`模板.js` | drpy JS 引擎（沿用旧配置） |
 | `js/` | 8 个 drpy 规则：芒果/爱奇艺/优酷/腾讯/搜狗/量子资源/金牌影视 + **新建的央视网.js** |
-| `json/` | 8 个规则：戏曲多多（莆仙戏已保留）、在线之家 zxzj.json、兔小贝、樱花动漫、动漫巴士、斗鱼、虎牙、看一看 |
+| `json/` | 2 个规则：戏曲多多（莆仙戏已保留）、在线之家 zxzj.json |
 | `tv-worker.js` | 父代理准备的 Cloudflare Worker（本任务未动） |
 
 ## spider.jar 反编译结论
@@ -55,7 +55,7 @@
   扬剧、皮影戏、绍兴莲花落、北路梆子、泗州戏、楚剧、庐剧、蒲剧、潮剧、评书、沪剧、粤剧、琼剧、藏剧、
   布袋戏、吕剧、闽剧、黔剧、滇剧、新疆曲子戏、陇剧、漫瀚剧。
 
-## 新 api.json 源单（21 个）与核实状态（2026-12-06 实测）
+## 新 api.json 源单（15 个）与核实状态（2026-12-06 实测）
 
 | 源 | 类型 | 状态 |
 |---|---|---|
@@ -74,12 +74,9 @@
 | 🐞360影视 | csp_SP360 | 可用。`api.web.360kan.com` 200 真数据 |
 | 🐞小苹果影视 | csp_LiteApple | 可用。`item.xpgcom.com` 200，`{"code":200,"msg":"success"}` |
 | 🧲80S影视 | csp_BLSGod | 可用。`www.80sgod.com` 200 真页面 |
-| 🐰兔小贝 | csp_XYQHiker | 可用。`tuxiaobei.com` 200（少儿） |
-| 🌸樱花动漫 | csp_XYQHiker | 可用。`yinghuadm.cn` 200 |
-| 🚌动漫巴士 | csp_XYQHiker | 可用。`dm84.tv` 200 |
-| 🐟斗鱼直播 | csp_XYQHiker | 可用。`m.douyu.com` 200 |
-| 🐯虎牙直播 | csp_XYQHiker | 可用。`live.cdn.huya.com` / `search.cdn.huya.com` 200；但规则里首页推荐链接是 `clan://XYQTVBox/虎牙主播.html`（本地文件，仓库里没有），首页推荐可能空白，分类不受影响 |
-| 👀看一看影视 | csp_XYQHiker | 可用。`kykyy.cc` 302 |
+
+
+> 2026-12-06 21:22 用户要求删掉兔小贝、樱花动漫、动漫巴士、斗鱼直播、虎牙直播、看一看影视 6 个源，已从 api.json、build_api.py 和 json/ 里删掉（源数 21 → 15），其余 15 个不动。
 
 直播：`live.txt` + `webview.m3u`（均走 `https://__TV_DOMAIN__/...`，EPG `epg.v1.mk`）。
 旧配置里那个没人用的 `3d75…m3u`（67 台只剩 8 台能播）已丢弃；`ipv4.m3u`（suxuang，alive）可作备用，
