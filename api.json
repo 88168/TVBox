@@ -6,13 +6,7 @@
     {
       "name": "live",
       "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/live.txt",
-      "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
-    },
-    {
-      "name": "webview.m3u",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/webview.m3u",
+      "url": "https://putian.750319.xyz/merged.txt",
       "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
     }
   ],

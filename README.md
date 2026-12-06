@@ -78,7 +78,7 @@
 
 > 2026-12-06 21:22 用户要求删掉兔小贝、樱花动漫、动漫巴士、斗鱼直播、虎牙直播、看一看影视 6 个源，已从 api.json、build_api.py 和 json/ 里删掉（源数 21 → 15），其余 15 个不动。
 
-直播：`live.txt` + `webview.m3u`，走 ghfast 代理取 IPTV 仓库的文件（`https://ghfast.top/https://raw.githubusercontent.com/88168/IPTV/main/live.txt`、`webview.m3u`，那边 workflow 每 30 分钟维护），EPG `epg.v1.mk`。tv.750319.xyz（GitHub Pages）只出配置与 js/json/jar，不出直播台单。
+直播：只用一个源 `https://putian.750319.xyz/merged.txt`（daily-nodes，10 组、约 300 台，Worker 现取永远新鲜；电影走 Worker 302/改写，地址不带过期签名），EPG `epg.v1.mk`。不再用老 IPTV 仓库的 live.txt/webview.m3u。
 旧配置里那个没人用的 `3d75…m3u`（67 台只剩 8 台能播）已丢弃；`ipv4.m3u`（suxuang，alive）可作备用，
 这次没放进去，需要时一行加上。
 
