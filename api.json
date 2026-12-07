@@ -11,6 +11,17 @@
     }
   ],
   "sites": [
+       {
+      "key": "csp_JianPian",
+      "name": "🔨荐片",
+      "type": 3,
+      "api": "csp_JianPian",
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://apijp.rinhome.com"
+    },  
     {
       "key": "drpy_js_百忙无果",
       "name": "官源 | 芒果TV[js]",
@@ -40,29 +51,18 @@
       "ext": "https://tv.750319.xyz/js/腾云驾雾.js"
     },
     {
-      "key": "drpy_js_央视网",
-      "name": "📺央视网[官]",
-      "type": 3,
-      "api": "https://tv.750319.xyz/api/drpy2.min.js",
-      "ext": "https://tv.750319.xyz/js/央视网.js"
-    },
-    {
-      "key": "csp_JianPian",
-      "name": "🔨荐片",
-      "type": 3,
-      "api": "csp_JianPian",
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://apijp.rinhome.com"
-    },
-    {
       "key": "drpy_js_菜狗",
       "name": "官源 | 搜狗[js]",
       "type": 3,
       "api": "https://tv.750319.xyz/api/drpy2.min.js",
       "ext": "https://tv.750319.xyz/js/菜狗.js"
+    },
+    {
+      "key": "drpy_js_央视网",
+      "name": "📺央视网[官]",
+      "type": 3,
+      "api": "https://tv.750319.xyz/api/drpy2.min.js",
+      "ext": "https://tv.750319.xyz/js/央视网.js"
     },
     {
       "key": "csp_XYQHiker_戏曲多多",
