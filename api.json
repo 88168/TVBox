@@ -110,6 +110,13 @@
    "hide": 1
   },
   {
+   "key": "drpy_js_暴风资源",
+   "name": "🌪️┃暴风┃资源",
+   "type": 3,
+   "api": "https://tv.750319.xyz/api/drpy2.min.js",
+   "ext": "https://tv.750319.xyz/js/暴风资源.js"
+  },
+  {
    "key": "drpy_js_金牌",
    "name": "金牌影视[js]",
    "type": 3,
