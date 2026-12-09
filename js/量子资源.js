@@ -13,8 +13,8 @@ var rule = {
     timeout: 5000,
     limit: 6,
     url: '/api.php/provide/vod?ac=detail&t=fyclass&pg=fypage&f=',
-    class_name: '国产剧&香港剧&韩国剧&动作片&剧情片&喜剧片&爱情片&国产动漫',
-    class_url: '13&14&15&6&11&7&8&29',
+    class_name: '电影片&连续剧&综艺片&动漫片&动作片&喜剧片&爱情片&科幻片&恐怖片&剧情片&战争片&国产剧&香港剧&韩国剧&欧美剧&记录片&台湾剧&日本剧&海外剧&泰国剧&大陆综艺&港台综艺&日韩综艺&欧美综艺&国产动漫&日韩动漫&欧美动漫&港台动漫&海外动漫&伦理片&电影解说&体育&足球&篮球&网球&斯诺克&预告片&短剧&动画片&AI漫剧',
+    class_url: '1&2&3&4&6&7&8&9&10&11&12&13&14&15&16&20&21&22&23&24&25&26&27&28&29&30&31&32&33&34&35&36&37&38&39&40&45&46&49&52',
     推荐: 'json:list;vod_name;vod_pic;vod_remarks;vod_id', // double: true, // 推荐内容是否双层定位
     // 一级: 'json:list;vod_name;vod_pic;vod_remarks;vod_id',
     一级: `js:
@@ -29,8 +29,8 @@ var rule = {
             return context == null || context == "" || context == "undefined" ? "" : context;
         }
         let d = [];
-        // 忽略分类
-        let cate_exclude = '34,35,45';
+        // 全分类保留（含伦理片 34）
+        let cate_exclude = ''; // 全分类都要，不排除任何分类（用户规矩）
         let type_id = getParam(input,'t');
         if(!cate_exclude.match(type_id)){
             let html = request(input);
@@ -85,8 +85,8 @@ var rule = {
     // 搜索: 'json:list;vod_name;vod_pic;vod_remarks;vod_id',
     搜索: `js:
         let d = [];
-        // 忽略分类
-        let cate_exclude = '34,35,45';
+        // 全分类保留（含伦理片 34）
+        let cate_exclude = ''; // 全分类都要，不排除任何分类（用户规矩）
         let html = request(input);
         let list = JSON.parse(html).list;
         list.forEach(function (it){

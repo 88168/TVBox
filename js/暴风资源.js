@@ -3,8 +3,7 @@
 // 写法照抄非凡资源.js：同款 JSON 采集站，同样有两条播放线。
 // 去广告：暴风有两条线，bfzy 是 share 播放页（含广告）、bfzym3u8 是直连 m3u8，
 // 默认播第一条，所以在二级里把直连 m3u8 排到前面，share 播放页放后面当备用。
-// 注意：暴风的 type 34 是韩国剧，不是伦理片，千万别排除 34；要排除的是
-// type 29（理论片，成人内容）。分类用的 8 个 id 均已实测有数据。
+// 全 48 分类（含理论片 29；34 是韩国剧），不排除任何分类（用户规矩）。
 var rule = {
     title: '暴风资源',
     host: 'https://bfzyapi.com',
@@ -20,8 +19,8 @@ var rule = {
     timeout: 5000,
     limit: 6,
     url: '/api.php/provide/vod?ac=detail&t=fyclass&pg=fypage&f=',
-    class_name: '国产剧&香港剧&韩国剧&欧美剧&动作片&喜剧片&科幻片&动漫片',
-    class_url: '31&33&34&32&21&22&24&39',
+    class_name: '电影片&动作片&喜剧片&恐怖片&科幻片&爱情片&剧情片&战争片&纪录片&理论片&连续剧&国产剧&欧美剧&香港剧&韩国剧&台湾剧&日本剧&海外剧&泰国剧&动漫片&国产动漫&日韩动漫&欧美动漫&港台动漫&海外动漫&综艺片&大陆综艺&港台综艺&日韩综艺&欧美综艺&动画片&电影解说&预告片&体育赛事&足球&篮球&网球&斯诺克&短剧大全&重生民国&穿越年代&现代言情&反转爽文&女恋总裁&闪婚离婚&都市脑洞&古装仙侠&AI漫剧',
+    class_url: '20&21&22&23&24&25&26&27&28&29&30&31&32&33&34&35&36&37&38&39&40&41&42&43&44&45&46&47&48&49&50&51&52&53&54&55&56&57&58&59&60&61&62&63&64&65&66&68',
     推荐: 'json:list;vod_name;vod_pic;vod_remarks;vod_id', // double: true, // 推荐内容是否双层定位
     // 一级: 'json:list;vod_name;vod_pic;vod_remarks;vod_id',
     一级: `js:
@@ -36,8 +35,8 @@ var rule = {
             return context == null || context == "" || context == "undefined" ? "" : context;
         }
         let d = [];
-        // 忽略分类：29 是理论片（成人内容）。注意 34 是韩国剧，不要排除。
-        var cate_exclude = '29'.split(',');
+        // 全分类保留（含理论片 29；34 是韩国剧）
+        var cate_exclude = ''.split(','); // 全分类都要，不排除任何分类（用户规矩）
         let type_id = getParam(input,'t');
         if(cate_exclude.indexOf(String(type_id)) === -1){
             let html = request(input);
@@ -92,8 +91,8 @@ var rule = {
     // 搜索: 'json:list;vod_name;vod_pic;vod_remarks;vod_id',
     搜索: `js:
         let d = [];
-        // 忽略分类：29 是理论片（成人内容）。注意 34 是韩国剧，不要排除。
-        var cate_exclude = '29'.split(',');
+        // 全分类保留（含理论片 29；34 是韩国剧）
+        var cate_exclude = ''.split(','); // 全分类都要，不排除任何分类（用户规矩）
         let html = request(input);
         let list = JSON.parse(html).list;
         list.forEach(function (it){
